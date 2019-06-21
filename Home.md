@@ -8,3 +8,4 @@ Para este proyecto se utilizo un [__PIC18F47j53__](http://ww1.microchip.com/down
 
 ![Micro](https://www.microchip.com/_images/ics/medium-PIC18F47J53-TQFP-44.png)
 
+## 
